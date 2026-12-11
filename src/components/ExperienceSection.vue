@@ -2,8 +2,8 @@
 import { experience } from '../data/profile'
 import ScreenshotGallery from './ScreenshotGallery.vue'
 
-const impactColors = ['blue', 'teal', 'violet', 'orange']
-const otherColors = ['orange', 'green']
+const impactColors = ['blue', 'teal', 'violet', 'green']
+const otherColors = ['blue', 'green']
 const tint = (c: string) => ({ '--c': `var(--c-${c})`, '--c-soft': `var(--c-${c}-soft)` })
 </script>
 

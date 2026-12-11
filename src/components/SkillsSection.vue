@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { education, languages, skills } from '../data/profile'
 
-const groupColors = ['blue', 'teal', 'violet', 'orange', 'green', 'yellow']
+const groupColors = ['blue', 'teal', 'violet', 'green', 'yellow']
 const tint = (c: string) => ({ '--c': `var(--c-${c})`, '--c-soft': `var(--c-${c}-soft)` })
 </script>
 

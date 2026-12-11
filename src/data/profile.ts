@@ -4,7 +4,6 @@ export const profile = {
   name: 'Novrasta Aslanzade',
   role: 'Frontend Developer',
   location: 'Baku, Azerbaijan',
-  coords: '40.41° N, 49.87° E',
   email: 'novrasta.aslanzade@gmail.com',
   github: 'https://github.com/aslanzaden',
   linkedin: 'https://www.linkedin.com/in/novrasta-aslanzade',
