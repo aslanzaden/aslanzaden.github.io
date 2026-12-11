@@ -7,8 +7,8 @@ const [firstName, ...rest] = profile.name.split(' ')
 const lastName = rest.join(' ')
 
 // Map palette, cycled across stats and focus tiles.
-const statColors = ['blue', 'teal', 'violet', 'orange']
-const focusColors = ['teal', 'violet', 'orange', 'green']
+const statColors = ['blue', 'teal', 'violet', 'green']
+const focusColors = ['teal', 'violet', 'blue', 'green']
 const tint = (c: string) => ({ '--c': `var(--c-${c})`, '--c-soft': `var(--c-${c}-soft)` })
 
 // Simple line icons for the focus tiles, keyed by profile.focus[].icon.
@@ -28,8 +28,6 @@ const icons: Record<string, string> = {
         <div class="intro">
           <span class="status">
             <span class="dot" />
-            <span class="coords">{{ profile.coords }}</span>
-            <span class="sep" />
             {{ profile.location }}
           </span>
           <h1>
@@ -152,14 +150,6 @@ const icons: Record<string, string> = {
     transform: scale(2);
     opacity: 0;
   }
-}
-.coords {
-  color: var(--text);
-}
-.sep {
-  width: 1px;
-  height: 14px;
-  background: var(--border);
 }
 h1 {
   margin-top: 28px;

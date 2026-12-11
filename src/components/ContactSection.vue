@@ -21,7 +21,7 @@ import TopoBackground from './TopoBackground.vue'
   </section>
   <footer class="container footer">
     <span>© {{ new Date().getFullYear() }} {{ profile.name }}</span>
-    <span class="mono">{{ profile.coords }} · {{ profile.location }}</span>
+    <span class="mono">{{ profile.location }}</span>
     <span>Built with Vue 3, TypeScript &amp; Vite</span>
   </footer>
 </template>
