@@ -100,9 +100,10 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
 .main img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top left;
+  /* Show the whole screenshot (they are ~1.9:1); letterbox anything narrower. */
+  aspect-ratio: 15 / 8;
+  object-fit: contain;
+  object-position: center;
 }
 .caption {
   padding: 10px 14px 0;
@@ -136,9 +137,10 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
 .thumb img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top left;
+  /* Show the whole screenshot (they are ~1.9:1); letterbox anything narrower. */
+  aspect-ratio: 15 / 8;
+  object-fit: contain;
+  object-position: center;
 }
 .lightbox {
   position: fixed;

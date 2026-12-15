@@ -15,7 +15,7 @@ const isDark = ref(false)
 
 onMounted(() => {
   const explicit = document.documentElement.dataset.theme
-  isDark.value = explicit ? explicit === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+  isDark.value = explicit ? explicit === 'dark' : true
 })
 
 function toggleTheme() {
