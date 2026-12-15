@@ -1,8 +1,8 @@
 :root {
-  --bg: #f8f3e9; /* warm paper-map cream */
+  --bg: #f5f7fb;
   --surface: #ffffff;
-  --surface-2: #f3ede1;
-  --border: #e6dccb;
+  --surface-2: #eef2f8;
+  --border: #dfe5ef;
   --text: #0f172a;
   --text-muted: #5a5f6e;
   --accent: #1e40af;
@@ -10,7 +10,7 @@
   --accent-text: #ffffff;
   --success: #15803d;
   --success-soft: #dcfce7;
-  --warning: #a16207;
+  --warning: #8a7300;
   --warning-soft: #fef9c3;
   --danger: #b91c1c;
   --map-bg: #e9eef5;
@@ -23,7 +23,7 @@
   --c-teal-soft: #ccfbf1;
   --c-green: #16a34a;
   --c-green-soft: #dcfce7;
-  --c-yellow: #ca8a04;
+  --c-yellow: #eab308;
   --c-yellow-soft: #fef9c3;
   --c-violet: #7c3aed;
   --c-violet-soft: #ede9fe;
@@ -31,9 +31,9 @@
   --ink-shadow: #0f172a;
   --pin-soft: #ede9fe;
   --contour: rgb(30 64 175 / 0.09);
-  --grid-line: rgb(120 84 30 / 0.07);
+  --grid-line: rgb(15 23 42 / 0.05);
   --route: rgb(30 64 175 / 0.28);
-  --shadow: 0 1px 2px rgb(90 60 20 / 0.05), 0 8px 24px rgb(90 60 20 / 0.08);
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.05), 0 8px 24px rgb(15 23 42 / 0.08);
   --radius: 14px;
   --font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
